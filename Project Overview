@@ -1,0 +1,8 @@
+//driver
+main()function
+
+1. addStudent()
+2. removeStudent()
+3. searchStudent()
+4. updateStuRecord()
+5. filterStudent()
